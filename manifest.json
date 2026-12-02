@@ -1,0 +1,25 @@
+{
+  "name": "CPNS 2026 Command Center — Mentor",
+  "short_name": "CPNS 2026",
+  "description": "Bimbel Intensif, Simulasi CAT SKD/SKB, Radar Formasi & Pengingat CPNS 2026 Dual-Profil (D-III Sanitasi & S-1 Kesmas).",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#F4F6FA",
+  "theme_color": "#0F2347",
+  "icons": [
+    {
+      "src": "./icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "./icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}

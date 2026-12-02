@@ -1,0 +1,17 @@
+PANDUAN CEPAT DEPLOY & INSTALL DI HP (GRATIS TANPA BATAS KREDIT)
+=================================================================
+
+Isi folder ini sudah lengkap (index.html, manifest.json, sw.js, icon-180/192/512.png)
+sehingga saat dibuka lewat HTTPS, ikon kustom Perisai Emas "CPNS 2026" akan muncul
+100% di layar utama Android maupun iPhone.
+
+OPSI 1 — CLOUDFLARE PAGES (PALING CEPAT, 1 MENIT, GRATIS):
+1. Ekstrak file ZIP ini ke satu folder di laptop Anda.
+2. Buka https://dash.cloudflare.com -> Workers & Pages -> Create -> Pages -> Direct Upload.
+3. Tarik (drag & drop) folder hasil ekstrak tadi lalu klik Deploy.
+4. Buka link HTTPS yang muncul di Chrome Android atau Safari iPhone, lalu klik "Install HP"!
+
+OPSI 2 — GITHUB PAGES (GRATIS SELAMANYA):
+1. Buat repository baru di GitHub, unggah seluruh isi folder hasil ekstrak ini (index.html, manifest.json, sw.js, icon-*.png).
+2. Buka Settings -> Pages -> pilih Branch "main" -> Save.
+3. Buka link https://<username>.github.io/<nama-repo>/ di HP Anda dan install ke Layar Utama.
